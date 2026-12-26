@@ -30,6 +30,11 @@ main {
     background-color: #f1cf7d;
     color: #202020;
 }
+.container1 button{
+    color: white;
+    background-color:  rgba(36, 1, 1, 0.959);
+    padding: 7px;
+}
 main img{
     width: 60%;
     max-height: 500px;
