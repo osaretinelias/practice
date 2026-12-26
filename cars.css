@@ -1,86 +1,45 @@
 body{
-    height: 100vh;
     margin: 0;
+    height: 100vh;;
 }
 
-/*nav styling*/
+
 nav{
-    background-color: #333;
     display: flex;
     justify-content: space-evenly;
+    background-color: rgba(36, 1, 1, 0.959);
     padding: 10px;
+
 }
 nav img{
-    height: 80px; 
-    width: 80px;
-    border-radius: 40px;;
-
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
 }
 nav a{
-    color: white;
     text-decoration: none;
-}
-
-main{
-    margin-top: 0;
-    background: url("Avion\ Calliope\ 27.jpeg");
-    background-repeat: no-repeat;
-    background-position: right center;
-    background-size: 100% auto;
-    min-height: 350px;
-    
-}
-
-.container1{
-    background-color: rgba(0, 0, 0, 0.3);
-    width: 50%;
-    border-radius: 5px;
-    padding: 10px;
-    position: relative;
-    top: 30px;
-    left: 20px;
-}
-
-button{
-    background-color: rgba(0, 0, 0, 0.804);
     color: white;
-    border-radius: 5px;
-    padding: 5px;
 }
 
-.landing{
-    max-width: 500px;
+/*main*/ 
+main {
+    display: flex;
 }
-
- footer{
-        background: #101010;
-        color: whitesmoke;
-        padding: 40px 30px;
-    }
-
- .footer-container{
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 30px;
-    }
-
-@media (max-width: 500px) {
-    .landing{
-    max-width: 250px;
-    height: auto;
-    margin: 10px;
-    }
-
-    .container1{
-    width: 70%;
-    position: relative;
-    top: 10px;
-    }
-
-    .container2{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }
+.container1{
+    padding: 10px;
+    background-color: #f1cf7d;
+    color: #202020;
+}
+main img{
+    width: 60%;
+    max-height: 500px;
+}
+.footer-container{
+    background-color: rgba(36, 1, 1, 0.959);
+    color: white;
+}
+@media (max-width: 550px) {
+   .card{
+    width: 32%;
+   }
 }
